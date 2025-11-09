@@ -1,5 +1,13 @@
 # Collaborative Slide Editor
 
+# Demo
+
+
+
+https://github.com/user-attachments/assets/8ed8f8b1-c5ca-43a7-9701-49be2a447684
+
+
+
 A real-time collaborative slide editor built with Next.js, React, and YJS that allows multiple users to edit presentations simultaneously.
 
 ## Features
